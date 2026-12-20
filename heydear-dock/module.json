@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "key": "dock",
+  "name": "Dock",
+  "description": "Pinned apps and window indicators",
+  "color": "#51e1c6",
+  "guide": "Adjust the glass and window indicators here. Manage pinned apps from the dock.",
+  "off_note": "Off restores the native KDE dock appearance.",
+  "remove_note": "The panel will use its native KDE appearance."
+}

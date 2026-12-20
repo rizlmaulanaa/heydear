@@ -1,0 +1,31 @@
+import QtQuick.tooling 1.2
+
+Module {
+    Component {
+        name: "LauncherLink"
+        accessSemantics: "reference"
+        prototype: "QObject"
+        exports: ["LauncherLink 1.0"]
+        exportMetaObjectRevisions: [256]
+        Method {
+            name: "toggle"
+            type: "bool"
+            Parameter { name: "anchor"; type: "QQuickItem"; isPointer: true }
+        }
+    }
+    Component {
+        name: "PopupEffects"
+        accessSemantics: "reference"
+        prototype: "QObject"
+        exports: ["PopupEffects 1.0"]
+        exportMetaObjectRevisions: [256]
+        Method { name: "restore" }
+        Method {
+            name: "apply"
+            type: "QRegion"
+            Parameter { name: "pane"; type: "QQuickItem"; isPointer: true }
+            Parameter { name: "radius"; type: "double" }
+            Parameter { name: "blur"; type: "bool" }
+        }
+    }
+}

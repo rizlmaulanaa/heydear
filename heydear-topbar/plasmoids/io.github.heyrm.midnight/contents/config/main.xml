@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="settingsJson" type="String"/>
+    <entry name="glassJson" type="String"/>
+    <entry name="originalTray" type="String"/>
+    <entry name="runToken" type="String"/>
+    <entry name="ack" type="String"/>
+  </group>
+</kcfg>

@@ -1,0 +1,15 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "io.github.heyrm.dock",
+    "Name": "HeyDEar Dock",
+    "Description": "Midnight Glass for the native Plasma bottom dock",
+    "Icon": "preferences-desktop-plasma",
+    "Category": "Utilities",
+    "License": "GPL-3.0-or-later",
+    "Authors": [{"Name":"Heyrm"}],
+    "Version": "1.0.1"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-MainScript": "ui/main.qml"
+}

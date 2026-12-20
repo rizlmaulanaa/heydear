@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "key": "topbar",
+  "name": "Top Bar",
+  "description": "Workspaces, clock and system tray",
+  "color": "#63ceff",
+  "guide": "Right-click the clock to preview changes on the panel. Click outside or press Esc to cancel.",
+  "off_note": "Off restores the original KDE panel and tray.",
+  "remove_note": ""
+}

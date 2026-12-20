@@ -1,0 +1,15 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "io.github.heyrm.midnight",
+    "Name": "HeyDEar Midnight Glass",
+    "Description": "Three islands for the existing Plasma top panel",
+    "Icon": "preferences-desktop-virtual",
+    "Category": "Utilities",
+    "License": "GPL-3.0-or-later",
+    "Authors": [{"Name":"Heyrm"}],
+    "Version": "1.6.3"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-MainScript": "ui/main.qml"
+}

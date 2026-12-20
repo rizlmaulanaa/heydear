@@ -1,0 +1,29 @@
+{
+  "panelHeight": 42,
+  "islandHeight": 32,
+  "top": 6,
+  "margin": 12,
+  "padding": 12,
+  "spacing": 8,
+  "radius": 16,
+  "iconSize": 16,
+  "background": "#111629",
+  "opacity": 0.42,
+  "primary": "#F1F5FF",
+  "secondary": "#A4AEC5",
+  "activeColor": "#168BFF",
+  "accent": "#00D4D8",
+  "font": "Inter",
+  "pointSize": 9,
+  "workspaceStyle": "numbers",
+  "dateFormat": "ddd, d MMM",
+  "clockFormat": "HH:mm",
+  "blur": true,
+  "networkSpeed": false,
+  "visibleTray": [
+    "org.kde.plasma.notifications",
+    "org.kde.plasma.networkmanagement",
+    "org.kde.plasma.volume",
+    "org.kde.plasma.battery"
+  ]
+}

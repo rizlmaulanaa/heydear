@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "key": "launcher",
+  "name": "Launcher",
+  "description": "App search, favorites and session controls",
+  "color": "#b7a0ff",
+  "guide": "Open the grid or Top Bar logo. Right-click an app to manage favorites, Dock pins or uninstall it. Shift + click opens KDE Kickoff.",
+  "off_note": "Off restores KDE Kickoff on the dock and HeyDEar Top Bar.",
+  "remove_note": "Clicking the app grid will open KDE Kickoff."
+}

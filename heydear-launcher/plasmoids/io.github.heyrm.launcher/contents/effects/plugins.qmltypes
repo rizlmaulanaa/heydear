@@ -1,0 +1,36 @@
+import QtQuick.tooling 1.2
+
+Module {
+    Component {
+        name: "LauncherBlur"
+        accessSemantics: "reference"
+        prototype: "QObject"
+        exports: ["LauncherBlur 1.0"]
+        exportMetaObjectRevisions: [256]
+        Method {
+            name: "apply"
+            type: "QRegion"
+            Parameter { name: "pane"; type: "QQuickItem"; isPointer: true }
+            Parameter { name: "radius"; type: "double" }
+        }
+    }
+    Component {
+        name: "PackageRemoval"
+        accessSemantics: "reference"
+        prototype: "QObject"
+        exports: ["PackageRemoval 1.0"]
+        exportMetaObjectRevisions: [256]
+        Method {
+            name: "inspect"
+            Parameter { name: "model"; type: "QAbstractItemModel"; isPointer: true }
+            Parameter { name: "row"; type: "int" }
+        }
+        Method { name: "continueInTerminal"; type: "bool" }
+        Signal {
+            name: "resolved"
+            Parameter { name: "backend"; type: "QString" }
+            Parameter { name: "package"; type: "QString" }
+        }
+        Signal { name: "unavailable" }
+    }
+}

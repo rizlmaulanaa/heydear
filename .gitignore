@@ -1,0 +1,23 @@
+# Python and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+*.log
+
+# Native Qt helpers are built from source on the target machine
+*.so
+*.o
+.build-*/
+build/
+
+# Local workspace files and desktop backups
+.env
+.env.*
+.vscode/
+.idea/
+*~
+*.bak
+*.tar.gz
+/backups/
+/backup/

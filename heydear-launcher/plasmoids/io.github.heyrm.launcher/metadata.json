@@ -1,0 +1,15 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "io.github.heyrm.launcher",
+    "Name": "HeyDEar Launcher",
+    "Description": "Midnight Glass application menu for a bottom panel with Kickoff",
+    "Icon": "view-app-grid-symbolic",
+    "Category": "Utilities",
+    "License": "GPL-3.0-or-later",
+    "Authors": [{"Name":"Heyrm"}],
+    "Version": "1.5.2"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-MainScript": "ui/main.qml"
+}
